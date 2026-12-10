@@ -1,6 +1,6 @@
 module github.com/cookpad/retrospector
 
-go 1.26.3
+go 1.27.5
 
 require (
 	github.com/Netflix/go-env v0.0.0-20201103003909-014a952cefe2
@@ -10,15 +10,15 @@ require (
 	github.com/guregu/dynamo v1.23.0
 	github.com/m-mizutani/golambda v1.1.2-0.20210120003800-682c70e675f3
 	github.com/rs/zerolog v1.33.0
-	github.com/slack-go/slack v0.15.0
-	github.com/stretchr/testify v1.10.0
+	github.com/slack-go/slack v0.23.1
+	github.com/stretchr/testify v1.11.1
 )
 
 require (
 	github.com/cenkalti/backoff/v4 v4.2.1 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/getsentry/sentry-go v0.9.0 // indirect
-	github.com/gorilla/websocket v1.4.2 // indirect
+	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/mattn/go-colorable v0.1.13 // indirect
 	github.com/mattn/go-isatty v0.0.19 // indirect
